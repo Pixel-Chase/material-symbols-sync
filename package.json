@@ -1,6 +1,6 @@
 {
   "name": "@zerolinkspace/material-symbols-sync",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Extract a Material Symbols subset font from your project sources (code + Stitch HTML designs), driven by a project-root config. Outputs inline or linked @font-face for web and WeChat/Alipay miniprograms.",
   "type": "module",
   "license": "MIT",
