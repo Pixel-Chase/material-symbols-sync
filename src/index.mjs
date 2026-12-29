@@ -101,7 +101,7 @@ async function planOutputs({ check = false, cwd, configPath } = {}) {
     }
   }
 
-  const fontOutputs = buildOutputs({ config, subsets, fontFamily: config.fontFamily })
+  const fontOutputs = buildOutputs({ config, subsets, fontFamily: config.outputFamily })
   const written = fontOutputs.map((output) => output.relPath)
   const outputs = [...fontOutputs]
   let diff = { added: [], removed: [] }
