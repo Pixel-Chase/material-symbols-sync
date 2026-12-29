@@ -123,10 +123,14 @@ export async function loadConfig({ cwd = process.cwd(), configPath = '' } = {}) 
     throw new Error('配置 emit 为空，无产物输出')
   }
 
+  const fontFamily = raw.fontFamily ?? 'Material Symbols Outlined'
+
   return {
     configPath: resolvedConfigPath,
     configDir,
-    fontFamily: raw.fontFamily ?? 'Material Symbols Outlined',
+    fontFamily,
+    // 产物 @font-face 的字体名。同一页面内多份子集字体同名会互相覆盖，需各自命名。
+    outputFamily: raw.outputFamily ?? fontFamily,
     axis: raw.axis ?? DEFAULT_AXIS,
     budgetBytes: raw.budgetBytes ?? DEFAULT_BUDGET_BYTES,
     manifest: raw.manifest ?? '',

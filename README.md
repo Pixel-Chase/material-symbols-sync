@@ -38,6 +38,17 @@ export default {
 }
 ```
 
+### Font family
+
+`fontFamily` is the family requested from Google Fonts. `outputFamily` (optional, defaults to `fontFamily`) is the `font-family` written to the generated `@font-face`.
+
+Set a unique `outputFamily` per app when several apps share one page (e.g. micro-frontends). Subsets with the same family name override each other, so icons missing from the last loaded subset render as plain text. Use the same name in your icon class.
+
+```js
+fontFamily: 'Material Symbols Outlined',
+outputFamily: 'Icons finance',
+```
+
 ### Collector options
 
 - `miniprogram-src`: `root`, `iconPropertyNames` (string[]), `jsxIconTag` (default `MaterialIcon`).
